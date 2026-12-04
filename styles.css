@@ -1,0 +1,173 @@
+body {
+  background-color: #0b0710;
+  color: #ffffff;
+  font-family: system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.hero-unico {
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #09050d;
+  background-image:
+    linear-gradient(to right, #09050d 18%, rgba(9, 5, 13, 0.25) 50%, #09050d 82%),
+    url("capaviolencia.jpg.jpg");
+  background-position: center, center;
+  background-size: 100% 100%, auto 88%;
+  background-repeat: no-repeat, no-repeat;
+}
+
+.topo-barra,
+.conteudo-principal,
+.rodape-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.conteudo-principal {
+  margin: auto 0;
+}
+
+.marca-topo {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.marca-topo span,
+.menu-lateral a:hover,
+.menu-lateral a.ativo {
+  color: #c88ce0;
+}
+
+.btn-sair,
+.btn-roxo {
+  background-color: #8c52a1;
+  color: #ffffff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.btn-sair {
+  font-size: 0.75rem;
+  padding: 0.35rem 1.1rem;
+}
+
+.btn-roxo:hover,
+.btn-sair:hover {
+  background-color: #a668bd;
+  color: #ffffff;
+}
+
+.bloco-texto {
+  max-width: 450px;
+}
+
+.titulo-hero {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.subtitulo-hero {
+  color: rgba(255, 255, 255, 0.75);
+  margin: 1rem 0 1.5rem;
+}
+
+.menu-lateral {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.menu-lateral a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.pilula-apoio {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50px;
+  padding: 0.35rem 1rem;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.8rem;
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.pilula-verde {
+  border-color: #69c97a;
+}
+
+.pilula-verde strong {
+  color: #7ee38f;
+}
+
+.navbar-custom,
+footer {
+  background-color: #140a1c;
+}
+
+.navbar-brand {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+.navbar-brand span,
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: #c88ce0;
+}
+
+.navbar-custom .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.card {
+  background-color: #23112e;
+  color: #ffffff;
+  border: 1px solid rgba(200, 140, 224, 0.25);
+}
+
+.card .text-muted {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.list-group-item {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 767px) {
+  .conteudo-principal {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu-lateral {
+    align-items: flex-start;
+  }
+}
